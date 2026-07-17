@@ -2,8 +2,6 @@
 
 ## Overview
 
-## Abstract
-
 This project presents an **Anti-Money Laundering (AML) System using Blockchain Technology** designed to improve the detection and investigation of suspicious financial transactions. Money laundering is a significant financial crime in which illegally obtained funds are processed through multiple transactions to disguise their origin and appear legitimate. As digital financial transactions continue to grow, traditional AML systems face challenges such as limited transparency, delayed detection, and difficulty identifying complex laundering patterns.
 
 To address these issues, the proposed system leverages **blockchain technology** to provide a secure, transparent, and tamper-resistant environment for recording financial transactions. Every transaction is stored within a block and cryptographically linked to previous blocks using hash functions, ensuring data integrity, immutability, and complete traceability of funds across the network.
