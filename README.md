@@ -223,31 +223,15 @@ __pycache__/
 
 # Screenshots
 
-You can add screenshots of:
+screenshots of:
 
-- Dashboard
-- Wallet Analysis
-- Transaction Monitoring
-- Investigation Report
-- Risk Analysis
-
-Example:
-
-```
-screenshots/dashboard.png
-```
-
----
-
-# Future Improvements
-
-- Machine Learning-based anomaly detection
-- Real-time blockchain monitoring
-- Multi-chain support
-- Wallet risk scoring
-- Automatic report generation
-- Graph-based transaction visualization
-- API integration with blockchain intelligence services
+- Swagger UI : <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/4036bb47-92ca-4fde-a394-7a0cc905c044" /> , <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/722aa936-0071-46df-bead-0dc51f952e5f" /> , <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/b13d1c9a-d5bd-43cc-95e1-964297fd708c" />
+- Dashboard : <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/dabdd4e3-9663-4eff-86b0-52ce18ffd57a" />
+- Wallet Analysis : <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/a581f75a-31a3-43f1-a866-bd2c18dd8331" />
+- Transaction Monitoring/Wallet Flow Tracing : <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/5ba2473a-f728-4ee8-b851-99aed7005964" />
+- SAR Report : <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/51663bbd-02ee-4682-81ce-7ce900dd9977" /> , <img width="1014" height="404" alt="image" src="https://github.com/user-attachments/assets/c09d517a-2a53-4677-8adf-9bc61befcc7c" />
+- Laundering Rings detection : <img width="980" height="1416" alt="image" src="https://github.com/user-attachments/assets/b5a06e2f-284c-4a69-ac43-a6700d4db1a0" />
+- Layering detection : <img width="980" height="1416" alt="image" src="https://github.com/user-attachments/assets/bc13c15e-80b5-40b3-95b9-e22b7c152ee1" />
 
 ---
 
@@ -295,4 +279,28 @@ https://github.com/HarshAntil2004
 
 ## Disclaimer
 
-This project is intended for educational, research, and demonstration purposes only. It should not be considered a replacement for professional blockchain forensic or regulatory compliance tools.
+This project is a prototype and proof-of-concept implementation of a Blockchain-based Anti-Money Laundering (AML) monitoring system. It is not intended for deployment in production or real-world financial environments in its current state.
+
+While the platform successfully demonstrates blockchain transaction monitoring and heuristic-based detection of suspicious activities such as layering and transaction rings, it has been developed primarily for educational, research, and demonstration purposes.
+
+Current Limitations
+The blockchain is a simulated implementation and does not connect to live blockchain networks.
+Detection logic is based on heuristic rules rather than advanced machine learning or AI models.
+The system has not been optimized for high transaction throughput, scalability, or real-time monitoring required by enterprise-grade financial systems.
+Security, fault tolerance, and regulatory compliance features necessary for production deployment are not fully implemented.
+The platform has not been validated against real-world financial datasets or integrated with banking infrastructure.
+Future Scope
+
+This project serves as a foundation for a real-world Blockchain AML Monitoring Platform. 
+
+# Future enhancements may include:
+
+Integration with live blockchain networks (Bitcoin, Ethereum, Hyperledger, etc.)
+Machine Learning and AI-based anomaly detection
+Real-time transaction monitoring and alerting
+Graph analytics for identifying complex laundering networks
+Risk scoring and automated compliance reporting
+Integration with KYC/AML compliance systems
+Cloud deployment with scalable microservices architecture
+
+This repository should be considered a prototype that demonstrates the feasibility of using blockchain technology for Anti-Money Laundering investigations and provides a strong starting point for future research and production-grade development.
