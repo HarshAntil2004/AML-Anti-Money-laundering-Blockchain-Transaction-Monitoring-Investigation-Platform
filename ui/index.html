@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AML Investigator Dashboard</title>
+
+  <link rel="stylesheet" href="/ui/style.css" />
+  <script src="https://unpkg.com/cytoscape/dist/cytoscape.min.js"></script>
+</head>
+
+<body>
+
+<!-- MENU -->
+<div class="menu-wrapper">
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+  <div id="menu" class="menu-dropdown">
+    <a href="/ui/index.html">Dashboard</a>
+    <a href="/ui/flow.html">Flow of Wallet</a>
+  </div>
+</div>
+
+<h1>AML Blockchain Transaction Monitoring & Investigation Platform</h1>
+
+<!-- ================= CONTROLS ================= -->
+
+<div id="controls">
+  <input id="wallet" placeholder="Wallet address">
+
+  <button onclick="analyze()">Analyze</button>
+  <button onclick="loadRings()">Detect Rings</button>
+  <button onclick="loadLayering()">Detect Layering</button>
+  <button onclick="generateSAR()">Generate SAR</button>
+</div>
+
+<!-- ================= DASHBOARD ================= -->
+
+<div id="dashboard" class="dashboard">
+
+  <div class="metric-grid" id="metrics"></div>
+
+  <h2>Top Risk Wallets</h2>
+  <div id="top-wallets"></div>
+
+</div>
+
+<div id="summary"></div>
+<div id="risk"></div>
+<div id="results"></div>
+<div id="graph"></div>
+
+<script src="/ui/app.js"></script>
+
+</body>
+</html>
